@@ -1,0 +1,1 @@
+Kuro keeps her collar and shoulders anchored. Her red irises lead, upper lids track their angle, and nose and chin follow with slight yaw and pitch. The ribbon stays at screen left. Preserve the blunt bangs and original portrait crop.
