@@ -6,6 +6,8 @@ A companion inspired by Kuchiba Chisa from *Wuthering Waves*.
 
 [Add to ChatGPT](https://chatgpt.com/s/sharepet_6b2c131bf2d48191b04ab1df8dee5e98) · [Installation](../README.md#installation) · [Установка](../README.md#установка)
 
+The exported sprite sheet and GIF previews have cleaned transparency edges; the artwork and frame timing are unchanged.
+
 ## Files
 
 - [Portrait](image%283%29.png)
