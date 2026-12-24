@@ -20,7 +20,7 @@ A companion inspired by Kuchiba Chisa from *Wuthering Waves*.
 
 `frames/` contains individual frames; `source-strips/` contains the generated artwork; `previews/` contains additional previews.
 
-Sprite sheet: 1536 × 2288 px, 8 × 11 cells (192 × 208 px). The application decides when each state plays.
+Sprite sheet: 1536 × 2288 px, 8 × 11 cells (192 × 208 px). The application decides when each state plays and how long each frame is displayed. The idle preview uses a shorter blink (250 ms instead of 390 ms); the floating Windows pet can still play it more slowly because its idle timing is controlled by the client. Source strips are the original artwork, not the updated atlas.
 
 ## Credits
 

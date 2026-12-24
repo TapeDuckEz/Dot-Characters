@@ -34,7 +34,7 @@ Give ChatGPT Work or Codex this prompt:
 
 ## Files
 
-Each character folder contains the sprite sheet, manifest, portrait, animated GIF previews, individual frames and source artwork. No Blender installation is required.
+Each character folder contains the sprite sheet, manifest, portrait, animated GIF previews, individual frames and source artwork. No Blender installation is required. Kuro’s idle blink has been shortened in the sprite and GIF previews; actual desktop playback timing is controlled by ChatGPT.
 
 ## Credits and usage
 
@@ -58,4 +58,4 @@ Dot Characters — коллекция анимированных аватаро�
 
 > Установи Kuro (или Femme Soule) из https://github.com/TapeDuckEz/Dot-Characters. Используй готовые файлы или ссылку ChatGPT, не генерируй персонажа заново и не заменяй мои другие аватары.
 
-Kuro — фан-образ Кучибы Чисы из Wuthering Waves, Femme Soule — неофициальная фан-работа по PUKEY GODDESS SHOT TRICK. Права на персонажей принадлежат правообладателям. Материалы предназначены для личного некоммерческого использования.
+Kuro — фан-образ Кучибы Чисы из Wuthering Waves, Femme Soule — неофициальная фан-работа по PUKEY GODDESS SHOT TRICK. Права на персонажей принадлежат правообладателям. Материалы предназначены для личного некоммерческого использования. Моргание Kuro ускорено в кадрах и GIF-предпросмотре; скорость плавающего питомца в Windows определяет приложение ChatGPT.
